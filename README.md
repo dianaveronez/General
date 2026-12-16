@@ -1,4 +1,4 @@
 # Project
-In this respository you are going to find information about how to download data and analyse them. 
-Tools: ArcGIS pro and HEC-RAS
+In this repository, you are going to find information about how to download data and analyse it. 
+Tools: ArcGIS Pro, QGIS, and HEC-RAS
 Ongoing work 
